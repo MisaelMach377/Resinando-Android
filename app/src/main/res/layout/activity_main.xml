@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/fondo_degradable">
+
+    <!--
+    CONTENEDOR DE LA "TARJETA" DE INICIO DE SESIÓN
+    Usamos un LinearLayout como contenedor visual con un fondo blanco,
+    esquinas redondeadas y una sombra (elevation) para separarlo del fondo celeste.
+    -->
+
+    <ImageView
+        android:id="@+id/ivProduct1"
+        android:layout_width="90dp"
+        android:layout_height="100dp"
+        android:paddingBottom="20dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/logoresinando"
+        tools:src="@drawable/logoresinando"
+        android:contentDescription="Imagen del producto Llavero Único"/>
+
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_background"
+        android:elevation="20dp"
+        android:orientation="vertical"
+        android:padding="32dp"
+        >
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:gravity="center"
+            android:text="Iniciar Sesion"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+
+
+        <!-- TEXTO DE CORREO -->
+        <TextView
+            android:layout_width="296dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="Correo"
+            android:inputType="textEmailAddress"
+            android:paddingStart="4dp"
+            android:paddingEnd="16dp"
+            android:textSize="20dp"
+            android:textColor="@color/black"
+            />
+
+        <!-- CAMPO DE CORREO -->
+        <EditText
+            android:id="@+id/etCorreo"
+            android:layout_width="296dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:inputType="textEmailAddress"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="20dp"
+            android:background="@drawable/rounded_campo"
+            android:textColor="@color/black"
+            />
+
+
+        <!-- TEXTO DE CONTRASEÑA -->
+        <TextView
+            android:layout_width="296dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:text="Contraseña"
+            android:paddingStart="4dp"
+            android:paddingEnd="16dp"
+            android:textSize="20dp"
+            android:textColor="@color/black"
+            />
+
+
+        <!-- CAMPO DE CONTRASEÑA -->
+        <EditText
+            android:id="@+id/etContrasena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:paddingStart="13dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="20dp"
+            android:inputType="textPassword"
+            android:background="@drawable/rounded_campo"
+            />
+
+        <!-- BOTÓN DE INGRESO -->
+        <Button
+            android:id="@+id/btnIngresar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:elevation="10dp"
+            android:background="@drawable/button_gradient"
+            android:text="INGRESAR"
+            android:textColor="@color/white"
+            app:backgroundTint="@null"
+            android:drawableTint="@color/black"
+            />
+
+        <!-- Opción de registro para una edición más completa -->
+        <TextView
+            android:id="@+id/tvRegistrarse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="10dp"
+            android:text="¿No tienes cuenta? Regístrate"
+            android:textColor="@color/moradoResinando"
+
+            />
+
+    </LinearLayout>
+
+
+</LinearLayout>

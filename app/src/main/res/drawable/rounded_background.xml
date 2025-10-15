@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Una forma simple (shape) para actuar como una tarjeta. -->
+    <!-- Define el color de fondo de la tarjeta (blanco) -->
+    <solid android:color="@color/whitedark"/>
+
+    <!-- Define el radio de las esquinas redondeadas -->
+    <corners android:radius="25dp"/>
+
+
+
+</shape>

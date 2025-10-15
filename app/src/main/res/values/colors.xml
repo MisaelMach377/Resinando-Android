@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Básicos -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores Primarios y de Énfasis (Material Design) -->
+    <color name="morado">#FF6200EE</color> <!-- Morado principal -->
+    <color name="moradoOscuro">#FF3700B3</color> <!-- Morado oscuro (para barra de estado) -->
+    <color name="turquesa">#FF03DAC5</color> <!-- Turquesa o Teal (para énfasis y elementos interactivos) -->
+
+    <!-- Colores de Estado -->
+    <color name="verde">#FF4CAF50</color> <!-- Verde (Éxito/Aprobado) -->
+    <color name="rojo">#FFF44336</color> <!-- Rojo (Error/Alerta) -->
+    <color name="amarillo">#FFFFEB3B</color> <!-- Amarillo (Advertencia) -->
+    <color name="celesteClaro">#FF87CEEB	</color> <!-- Celesteclaro (Advertencia) -->
+    <color name="celesteSuave">#FFAFD5E8	</color> <!-- Celestesuave (Advertencia) -->
+    <color name="celeste">#FF00BFFF		</color> <!-- celeste (Advertencia) -->
+    <color name="moradoResinando">#9966CC	</color> <!-- morado (Advertencia) -->
+    <color name="celesteResinando">#11D3C5		</color> <!-- celeste (Advertencia) -->
+    <color name="blancoResinando">#FFF1E4		</color> <!-- blanco (Advertencia) -->
+    <color name="gray">#CCCCCC		</color> <!-- Plomo (Advertencia) -->
+    <color name="whitedark">#FAFAFA		</color> <!-- Plomo (Advertencia) -->
+
+
+
+    <!-- Tus colores personalizados (Amarillo Suave que ya definimos) -->
+    <color name="amarillo_fondo">#FFFFCC</color>
+</resources>

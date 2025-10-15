@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/moradoResinando"
+    android:paddingBottom="24dp"
+    tools:context=".CartActivity">
+
+    <!-- BARRA DE NAVEGACIÓN PERSONALIZADA CON BOTÓN DE RETROCESO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="16dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="8dp"
+        android:gravity="center_vertical">
+
+        <!-- ⬅️ BOTÓN DE RETROCESO (tvBack) -->
+        <ImageView
+            android:id="@+id/ivretroceso"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/flecha_atras"
+            app:tint="@color/white"
+            android:contentDescription="regresar"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- Título de la pantalla -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text=" Carrito de Compras"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+    <!-- LÍNEA SEPARADORA -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#99FFFFFF"
+        android:layout_marginBottom="24dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"/>
+
+    <!-- Contenido del Carrito -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/rounded_background"
+        android:fillViewport="true">
+
+        <!-- ESTE ES EL LUGAR DONDE DEBES PONER EL ID: @+id/llCartContent -->
+        <!-- Es un LinearLayout DENTRO del ScrollView, y es el que limpia CartActivity.kt -->
+        <LinearLayout
+            android:id="@+id/llCartContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"/>
+
+    </ScrollView>
+
+    <!-- Botón de checkout -->
+    <Button
+        android:id="@+id/btnCheckout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Finalizar Compra ($0.00)"
+        android:backgroundTint="@color/celesteResinando"
+        android:textColor="@color/moradoResinando"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:textSize="18sp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"/>
+
+</LinearLayout>
